@@ -1,0 +1,2 @@
+Standard deviation of trial 1 dataset for settling time is 8.511168491512143
+Standard deviation of trial 1 dataset for steady state error is 63.82877836268471
